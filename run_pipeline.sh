@@ -26,7 +26,7 @@ fi
 
 case $PROJECT_NAME in
 
-  adhoc|gasadhoc|bacid|rogas|svgasuit)
+  adhoc|gasadhoc|bacid|vibrio|rogas|svgasuit)
     GENUS_ALL="other"
     ;;
   dsshig|svshig)
